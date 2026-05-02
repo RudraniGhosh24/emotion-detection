@@ -1,0 +1,46 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model files (too large for git)
+*.pb
+*.h5
+*.hdf5
+*.pkl
+*.ckpt
+
+# Images / datasets
+images/raw/
+images/processed/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+
+# Training outputs
+*.png
+*.jpg
+logs/
+
+# Temporary files
+*.mp3
+*.wav
+temp/
+tmp/
